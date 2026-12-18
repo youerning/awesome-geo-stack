@@ -1,0 +1,101 @@
+# Awesome GEO Stack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated stack of agent skills, open-source tools, code, and official docs for Generative Engine Optimization (GEO) and AI search visibility.
+
+English | [简体中文](README.zh-CN.md)
+
+Generative Engine Optimization (GEO) is the practice of making content discoverable, retrievable, and citable in AI-generated answers from ChatGPT, Google AI Overviews, Google AI Mode, Perplexity, Gemini, Claude, Copilot, and other generative search engines. This list is organized around three principles:
+
+- Skills first: installable agent skills lead the list, because they turn GEO advice into repeatable workflows inside coding agents.
+- Open source first: tools, code, and systems in the main sections are open source; commercial platforms live in a clearly labeled appendix.
+- Official docs first: the documentation section links only to first-party sources from search engines and AI platforms.
+
+Metadata: each entry ends with a compact snapshot, for example ★ 36k · MIT · pushed 2026-12 · Claude Code / Codex. Stars, licenses, and last push dates come from the GitHub API, citation counts come from {{ citations_source }}, and curated fields are documented in contributing.md. Values are refreshed monthly; the current snapshot is {{ snapshot_month }}.
+
+Pick a reading path:
+
+- Want to install a GEO skill into Claude Code, Codex, Cursor, or another coding agent? Start with Agent Skills.
+- Want libraries, linters, command-line tools, or an MCP server to build with? Start with Open-Source Tools & Code.
+- Want to self-host an AI visibility tracker or an end-to-end GEO system? Start with GEO Systems.
+- Want the ground truth on crawlers, robots.txt, and how AI answers select sources? Start with Official Docs.
+- Want peer-reviewed evidence or large industry studies? Start with Research & Papers.
+
+## Contents
+
+- [Agent Skills](#agent-skills)
+- [Open-Source Tools & Code](#open-source-tools--code)
+- [GEO Systems](#geo-systems)
+- [Official Docs](#official-docs)
+- [Research & Papers](#research--papers)
+  - [Foundational Papers](#foundational-papers)
+  - [Benchmarks & Datasets](#benchmarks--datasets)
+  - [Industry Studies & Articles](#industry-studies--articles)
+- [Commercial Tools](#commercial-tools)
+
+## Agent Skills
+
+Installable skills for coding agents such as Claude Code, Codex, Cursor, and Gemini CLI. Each entry links to a public repository with its own install instructions and supported agents. The closing metadata lists stars, license, last push month, and compatible agents.
+
+{% for item in sections.skills.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+## Open-Source Tools & Code
+
+Libraries, linters, command-line tools, agents, and an MCP server that you can run locally or embed in your own GEO pipeline. The closing metadata lists stars, license, last push month, and tool form.
+
+{% for item in sections.tools.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+## GEO Systems
+
+End-to-end, self-hostable platforms for monitoring and improving how brands appear, get mentioned, and get cited in AI answers. Entries are alphabetical. The closing metadata lists stars, license, last push month, covered AI engines when documented, and deployment model.
+
+{% for item in sections.systems.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+## Official Docs
+
+First-party documentation from search engines and AI platforms on crawling, indexing, robots.txt controls, and appearance in generative answers. Only official vendor domains are listed here. The closing metadata lists publisher, document type, and the month this list last checked the page.
+
+{% for item in sections.docs.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+## Research & Papers
+
+Peer-reviewed papers, preprints, benchmarks, and industry studies on generative engine optimization, citation behavior, and ranking manipulation.
+
+### Foundational Papers
+
+{% for item in sections.papers.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+### Benchmarks & Datasets
+
+{% for item in sections.benchmarks.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+### Industry Studies & Articles
+
+{% for item in sections.industry.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+## Commercial Tools
+
+**Commercial · Not audited.** The platforms below are commercial products listed for reference only. Entries are alphabetical, are not evaluated or endorsed by this list, and cannot pay for placement. The closing metadata lists product category, starting published price or pricing on request, and stated engine coverage when available.
+
+{% for item in sections.commercial.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.en }} _{{ meta(item, 'en') }}_
+{% endfor %}
+
+## Contributing
+
+Contributions are welcome. Read [contributing.md](contributing.md) for the inclusion criteria, entry format, metadata fields, and review process, then open a pull request or an issue. Edit `data/resources.json` and regenerate the README files with `uv run python scripts/geo_stack.py render`; run `pnpm install && pnpm lint` locally before submitting.
+
+To the extent possible under law, the authors have waived all copyright and related or neighboring rights to this list under [CC0 1.0](LICENSE). Code samples are available under the [MIT license](LICENSE-CODE).

@@ -1,0 +1,41 @@
+name: Refresh metadata
+
+on:
+  schedule:
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: uv sync --frozen
+      - name: Refresh snapshot metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: uv run python scripts/geo_stack.py refresh
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - name: Commit changes
+        run: |
+          if git diff --quiet; then
+            echo "Metadata is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.zh-CN.md data/resources.json
+          git commit -m "chore: refresh metadata snapshot"
+          git push

@@ -1,0 +1,1360 @@
+{
+  "schema_version": 1,
+  "snapshot": {
+    "date": "2026-12-18",
+    "citations_source": "OpenAlex"
+  },
+  "sections": [
+    {
+      "id": "skills",
+      "kind": "skill",
+      "items": [
+        {
+          "id": "china-geo-optimizer",
+          "name": "China GEO Optimizer",
+          "url": "https://github.com/esncy/china-geo-optimizer",
+          "description": {
+            "en": "Chinese-language GEO skill that adapts content for Kimi, Doubao, DeepSeek, Wenxin, Tongyi Qianwen, and other Chinese AI engines.",
+            "zh": "面向中国 AI 引擎生态的 GEO 技能，针对 Kimi、豆包、DeepSeek、文心一言、通义千问等引擎优化内容。"
+          },
+          "meta": {
+            "agents": [
+              "OpenClaw"
+            ]
+          },
+          "repo": {
+            "full_name": "esncy/china-geo-optimizer",
+            "stars": 16,
+            "license": "MIT",
+            "pushed_at": "2026-04-30",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "claude-seo",
+          "name": "Claude SEO",
+          "url": "https://github.com/AgriciDaniel/claude-seo",
+          "description": {
+            "en": "SEO audit plugin for Claude Code with 30 sub-skills and 20 agents covering technical SEO, schema, GEO/AEO, and AI crawler readiness.",
+            "zh": "Claude Code 的 SEO 审计插件，包含 30 个子技能与 20 个智能体，覆盖技术 SEO、schema、GEO/AEO 与 AI 爬虫可访问性。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Codex (limited)"
+            ]
+          },
+          "repo": {
+            "full_name": "AgriciDaniel/claude-seo",
+            "stars": 36140,
+            "license": "MIT",
+            "pushed_at": "2026-12-16",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "everyinfra-seo-skills",
+          "name": "EveryInfra SEO Skills",
+          "url": "https://github.com/everyinfra/seo-skills",
+          "description": {
+            "en": "Global SEO and GEO skill pack for Claude Code, Codex, and ten agent hosts, with 56 standard-library scripts and 18 market portals.",
+            "zh": "面向 Claude Code、Codex 等十个智能体宿主平台的全球 SEO/GEO 技能包，内置 56 个标准库脚本与 18 个市场门户。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Gemini CLI",
+              "Copilot"
+            ]
+          },
+          "repo": {
+            "full_name": "everyinfra/seo-skills",
+            "stars": 1693,
+            "license": "Apache-2.0",
+            "pushed_at": "2026-12-17",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "fire-your-seo-agency",
+          "name": "Fire Your SEO Agency",
+          "url": "https://github.com/leopard627/fire-your-seo-agency",
+          "description": {
+            "en": "Claude Code skill that audits and optimizes sites for SEO, AEO, GEO, LLMO, and Naver NEO.",
+            "zh": "一个 Claude Code 技能，自动审计并优化站点的 SEO、AEO、GEO、LLMO 与 Naver NEO。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Codex"
+            ]
+          },
+          "repo": {
+            "full_name": "leopard627/fire-your-seo-agency",
+            "stars": 1042,
+            "license": "MIT",
+            "pushed_at": "2026-12-15",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "geo-optimizer-skill",
+          "name": "GEO Optimizer Skill",
+          "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+          "description": {
+            "en": "Open-source GEO engine that scores any site from 0 to 100 for AI answer readiness and returns concrete fixes.",
+            "zh": "开源 GEO 引擎，为任意网站给出 0 到 100 的 AI 答案就绪度评分，并返回具体修复建议。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Cursor",
+              "Windsurf (MCP)"
+            ]
+          },
+          "repo": {
+            "full_name": "Auriti-Labs/geo-optimizer-skill",
+            "stars": 1513,
+            "license": "MIT",
+            "pushed_at": "2026-12-17",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "geo-seo-claude",
+          "name": "geo-seo-claude",
+          "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+          "description": {
+            "en": "GEO-first SEO skill for Claude Code that scores citability, audits AI crawler access, and rewrites content for AI search.",
+            "zh": "GEO 优先的 Claude Code SEO 技能，可评估内容可引用性、审计 AI 爬虫访问并改写内容以适配 AI 搜索。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code"
+            ]
+          },
+          "repo": {
+            "full_name": "zubair-trabzada/geo-seo-claude",
+            "stars": 12375,
+            "license": "MIT",
+            "pushed_at": "2026-12-17",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "gtm-engineer-skills",
+          "name": "GTM Engineer Skills",
+          "url": "https://github.com/onvoyage-ai/gtm-engineer-skills",
+          "description": {
+            "en": "Agent workflows that produce AEO audits, GEO prompt clusters, content architecture, and code-level website fixes.",
+            "zh": "一套智能体工作流，产出 AEO 审计、GEO 提示词聚类、内容架构与代码级站点修复。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Codex"
+            ]
+          },
+          "repo": {
+            "full_name": "onvoyage-ai/gtm-engineer-skills",
+            "stars": 1384,
+            "license": "MIT",
+            "pushed_at": "2026-10-11",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "notfair-plugin",
+          "name": "NotFair Plugin",
+          "url": "https://github.com/nowork-studio/notfair-plugin",
+          "description": {
+            "en": "SEO, GEO, and marketing workflows for Claude Code, Codex, Hermes, and other compatible agents, from site audits to traffic-drop investigations.",
+            "zh": "面向 Claude Code、Codex、Hermes 等兼容智能体的 SEO、GEO 与营销工作流，覆盖站点审计到流量下滑排查。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Gemini CLI",
+              "Hermes"
+            ]
+          },
+          "repo": {
+            "full_name": "nowork-studio/notfair-plugin",
+            "stars": 4418,
+            "license": "MIT",
+            "pushed_at": "2026-12-14",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "seo-prompt-master",
+          "name": "SEO Prompt Master",
+          "url": "https://github.com/umutxyp/Seo-Promt-Master",
+          "description": {
+            "en": "Zero-dependency CLI plus agent skill for technical SEO and GEO audits, with 47 prompts and a cited knowledge base of search engine rules.",
+            "zh": "零依赖 CLI 加智能体技能，用于技术 SEO 与 GEO 审计，内置 47 条提示词与可溯源的搜索引擎规则知识库。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Gemini CLI",
+              "Copilot"
+            ]
+          },
+          "repo": {
+            "full_name": "umutxyp/Seo-Promt-Master",
+            "stars": 609,
+            "license": "MIT",
+            "pushed_at": "2026-12-16",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "seo-skills",
+          "name": "SEO Skills",
+          "url": "https://github.com/Illyism/seo-skills",
+          "description": {
+            "en": "Thirty-two open-source SEO and GEO skills for Claude Code, Cursor, Codex, and Antigravity, covering technical SEO, Search Console, and AEO.",
+            "zh": "32 个开源 SEO/GEO 技能，支持 Claude Code、Cursor、Codex 与 Antigravity，覆盖技术 SEO、Search Console 与 AEO。"
+          },
+          "meta": {
+            "agents": [
+              "Claude Code",
+              "Cursor",
+              "Codex",
+              "Antigravity"
+            ]
+          },
+          "repo": {
+            "full_name": "Illyism/seo-skills",
+            "stars": 2624,
+            "license": "MIT",
+            "pushed_at": "2026-12-15",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "ultimate-seo-geo",
+          "name": "Ultimate SEO + GEO",
+          "url": "https://github.com/mykpono/ultimate-seo-geo",
+          "description": {
+            "en": "LLM-agnostic SEO and GEO audit agent that works through AGENTS.md on any coding tool and generates deployable fixes.",
+            "zh": "与模型无关的 SEO/GEO 审计智能体，通过 AGENTS.md 适配各类编码工具，并生成可直接部署的修复。"
+          },
+          "meta": {
+            "agents": [
+              "AGENTS.md-compatible agents"
+            ]
+          },
+          "repo": {
+            "full_name": "mykpono/ultimate-seo-geo",
+            "stars": 116,
+            "license": "MIT",
+            "pushed_at": "2026-12-16",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "kind": "tool",
+      "items": [
+        {
+          "id": "aeo-audit-action",
+          "name": "AEO Audit Action",
+          "url": "https://github.com/Canonry/aeo-audit-action",
+          "description": {
+            "en": "GitHub Action that runs a static AEO audit on a site in continuous integration.",
+            "zh": "在持续集成中对站点执行静态 AEO 审计的 GitHub Action。"
+          },
+          "meta": {
+            "form": "GitHub Action"
+          },
+          "repo": {
+            "full_name": "Canonry/aeo-audit-action",
+            "stars": 1,
+            "license": "MIT",
+            "pushed_at": "2026-12-09",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "agent-readiness",
+          "name": "Agent Readiness",
+          "url": "https://github.com/Canonry/agent-readiness",
+          "description": {
+            "en": "TypeScript library and CLI that scores how ready a website is for AI agents and crawlers.",
+            "zh": "TypeScript 库与 CLI，评估网站对 AI 智能体与爬虫的就绪程度。"
+          },
+          "meta": {
+            "form": "library + CLI"
+          },
+          "repo": {
+            "full_name": "Canonry/agent-readiness",
+            "stars": 8,
+            "license": "MIT",
+            "pushed_at": "2026-12-09",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "answerlint",
+          "name": "answerlint",
+          "url": "https://github.com/rakeshcheekatimala/answerlint",
+          "description": {
+            "en": "CLI that audits web content for AEO and GEO scores, inspired by Lighthouse.",
+            "zh": "受 Lighthouse 启发、为网页内容打 AEO 与 GEO 分数的命令行审计工具。"
+          },
+          "meta": {
+            "form": "CLI"
+          },
+          "repo": {
+            "full_name": "rakeshcheekatimala/answerlint",
+            "stars": 8,
+            "license": "MIT",
+            "pushed_at": "2026-10-28",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "egeoagents",
+          "name": "eGEOagents",
+          "url": "https://github.com/mverab/eGEOagents",
+          "description": {
+            "en": "Open-source GEO and AEO toolkit that optimizes content to be retrieved and cited by generative answer engines.",
+            "zh": "开源 GEO 与 AEO 工具集，优化内容以便被生成式答案引擎检索与引用。"
+          },
+          "meta": {
+            "form": "toolkit"
+          },
+          "repo": {
+            "full_name": "mverab/eGEOagents",
+            "stars": 224,
+            "license": "MIT",
+            "pushed_at": "2026-12-08",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "geo-lint",
+          "name": "geo-lint",
+          "url": "https://github.com/IJONIS/geo-lint",
+          "description": {
+            "en": "GEO linter with 92 rules for SEO, GEO, and content quality that AI agents can run, read, and fix.",
+            "zh": "开源的 GEO linter，内置 92 条 SEO、GEO 与内容质量规则，可由 AI 智能体直接运行、读取并自动修复。"
+          },
+          "meta": {
+            "form": "linter"
+          },
+          "repo": {
+            "full_name": "IJONIS/geo-lint",
+            "stars": 41,
+            "license": "MIT",
+            "pushed_at": "2026-03-19",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "geo-optimizer",
+          "name": "geo-optimizer",
+          "url": "https://github.com/geo-team-red/geo-optimizer",
+          "description": {
+            "en": "Pluggable Go framework for generative engine optimization with built-in strategies and a clean extension interface.",
+            "zh": "可插拔的 Go 语言 GEO 框架，内置常用优化策略与清晰的扩展接口。"
+          },
+          "meta": {
+            "form": "framework (Go)"
+          },
+          "repo": {
+            "full_name": "geo-team-red/geo-optimizer",
+            "stars": 102,
+            "license": "MIT",
+            "pushed_at": "2026-03-27",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "mcp-geo",
+          "name": "mcp-geo",
+          "url": "https://github.com/AKzar1el/mcp-geo",
+          "description": {
+            "en": "DigestSEO MCP server that tracks brand mentions and citations across AI search platforms for SEO and GEO teams.",
+            "zh": "DigestSEO 的 MCP 服务器，为 SEO 与 GEO 团队追踪品牌在 AI 搜索平台中的提及与引用。"
+          },
+          "meta": {
+            "form": "MCP server"
+          },
+          "repo": {
+            "full_name": "AKzar1el/mcp-geo",
+            "stars": 67,
+            "license": "MIT",
+            "pushed_at": "2026-12-15",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "opengso",
+          "name": "OpenGSO",
+          "url": "https://github.com/sherwinvishesh/OpenGSO",
+          "description": {
+            "en": "Command-line tool that scores a site for AI readability, writes a Markdown twin of every page, and serves it to agents at the same URL.",
+            "zh": "命令行工具，为站点评估 AI 可读性、为每个页面生成 Markdown 孪生版本，并在同一 URL 上面向智能体提供。"
+          },
+          "meta": {
+            "form": "CLI"
+          },
+          "repo": {
+            "full_name": "sherwinvishesh/OpenGSO",
+            "stars": 369,
+            "license": "Apache-2.0",
+            "pushed_at": "2026-12-07",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "kind": "system",
+      "items": [
+        {
+          "id": "ansvisor",
+          "name": "Ansvisor",
+          "url": "https://github.com/ansvisor/ansvisor",
+          "description": {
+            "en": "Open-source AI marketing platform for AI search that helps teams win answers on ChatGPT, Gemini, and Google AI Overviews.",
+            "zh": "面向 AI 搜索的开源 AI 营销平台，帮助团队在 ChatGPT、Gemini 与 Google AI Overviews 的回答中胜出。"
+          },
+          "meta": {
+            "engines": [
+              "ChatGPT",
+              "Gemini",
+              "AI Overviews"
+            ],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "ansvisor/ansvisor",
+            "stars": 277,
+            "license": "MIT",
+            "pushed_at": "2026-12-18",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "aperture",
+          "name": "Aperture",
+          "url": "https://github.com/anyin-ai/aperture",
+          "description": {
+            "en": "Open-source AI visibility monitoring and analytics across ChatGPT, Perplexity, and Google AI Overviews.",
+            "zh": "开源 AI 可见性监测与分析平台，覆盖 ChatGPT、Perplexity 与 Google AI Overviews。"
+          },
+          "meta": {
+            "engines": [
+              "ChatGPT",
+              "Perplexity",
+              "AI Overviews"
+            ],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "anyin-ai/aperture",
+            "stars": 32,
+            "license": "MIT",
+            "pushed_at": "2026-12-15",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "caldrin-search",
+          "name": "Caldrin Search",
+          "url": "https://github.com/ankurmans/caldrin-search-oss",
+          "description": {
+            "en": "Self-hostable SEO and AI visibility platform with an MCP server that runs on Cloudflare with your own provider keys.",
+            "zh": "可自部署的 SEO 与 AI 可见性平台，自带 MCP 服务器，使用自有模型密钥即可运行在 Cloudflare 上。"
+          },
+          "meta": {
+            "engines": [],
+            "deploy": [
+              "self_hosted",
+              "cloudflare"
+            ]
+          },
+          "repo": {
+            "full_name": "ankurmans/caldrin-search-oss",
+            "stars": 860,
+            "license": "AGPL-3.0",
+            "pushed_at": "2026-12-03",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "canonry",
+          "name": "Canonry",
+          "url": "https://github.com/Canonry/canonry",
+          "description": {
+            "en": "Self-hosted, agent-first AEO and AI SEO platform that tracks and acts on brand mentions and citations across AI answers.",
+            "zh": "自部署、智能体优先的 AEO 与 AI SEO 平台，追踪并处理品牌在 AI 回答中的提及与引用。"
+          },
+          "meta": {
+            "engines": [],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "Canonry/canonry",
+            "stars": 233,
+            "license": "MIT",
+            "pushed_at": "2026-12-18",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "elmo",
+          "name": "Elmo",
+          "url": "https://github.com/elmohq/elmo",
+          "description": {
+            "en": "Self-hostable AEO and GEO platform that tracks brand mentions, citations, and sentiment across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews.",
+            "zh": "可自部署的 AEO 与 GEO 平台，追踪品牌在 ChatGPT、Claude、Perplexity、Gemini 与 Google AI Overviews 中的提及、引用与情感倾向。"
+          },
+          "meta": {
+            "engines": [
+              "ChatGPT",
+              "Claude",
+              "Perplexity",
+              "Gemini",
+              "AI Overviews"
+            ],
+            "deploy": [
+              "self_hosted",
+              "managed_cloud"
+            ]
+          },
+          "repo": {
+            "full_name": "elmohq/elmo",
+            "stars": 906,
+            "license": "MIT",
+            "pushed_at": "2026-12-17",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "gego",
+          "name": "Gego",
+          "url": "https://github.com/AI2HU/gego",
+          "description": {
+            "en": "Generative Engine Optimization tracker for monitoring a brand across large language models.",
+            "zh": "跨多个大语言模型监测品牌 GEO 表现的追踪系统。"
+          },
+          "meta": {
+            "engines": [
+              "LLMs"
+            ],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "AI2HU/gego",
+            "stars": 113,
+            "license": "GPL-3.0",
+            "pushed_at": "2026-07-23",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "geo-aeo-tracker",
+          "name": "GEO/AEO Tracker",
+          "url": "https://github.com/danishashko/geo-aeo-tracker",
+          "description": {
+            "en": "Local-first prompt tracker for ChatGPT, Gemini, and Google AI Mode that monitors brand mentions, citations, and competitors by country.",
+            "zh": "本地优先的提示词追踪器，覆盖 ChatGPT、Gemini 与 Google AI Mode，按国家监测品牌提及、引用与竞品。"
+          },
+          "meta": {
+            "engines": [
+              "ChatGPT",
+              "Gemini",
+              "AI Mode"
+            ],
+            "deploy": [
+              "local_first"
+            ]
+          },
+          "repo": {
+            "full_name": "danishashko/geo-aeo-tracker",
+            "stars": 352,
+            "license": "MIT",
+            "pushed_at": "2026-12-17",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "geoflow",
+          "name": "GEOFlow",
+          "url": "https://github.com/yaojingang/GEOFlow",
+          "description": {
+            "en": "Open-source content engineering and multi-site distribution platform for GEO workflows, with AI quality inspection.",
+            "zh": "开源 GEO 内容工程与多站点分发平台，带 AI 质量检查。"
+          },
+          "meta": {
+            "engines": [],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "yaojingang/GEOFlow",
+            "stars": 4305,
+            "license": "AGPL-3.0",
+            "pushed_at": "2026-12-14",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "geolook",
+          "name": "GEOLook",
+          "url": "https://github.com/aigclink/geolook",
+          "description": {
+            "en": "Open-source end-to-end GEO implementation covering analysis, diagnosis, strategy, tickets, execution, and verification.",
+            "zh": "开源端到端 GEO 落地系统，覆盖现状分析、诊断、策略、工单、执行与验证。"
+          },
+          "meta": {
+            "engines": [],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "aigclink/geolook",
+            "stars": 853,
+            "license": "MIT",
+            "pushed_at": "2026-08-10",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "georank",
+          "name": "GEORank",
+          "url": "https://github.com/yaojingang/GEORank",
+          "description": {
+            "en": "Open-source GEO ranking and optimization platform for tracking and improving brand visibility in generative engines.",
+            "zh": "开源 GEO 排名与优化平台，追踪并提升品牌在生成式引擎中的可见性。"
+          },
+          "meta": {
+            "engines": [],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "yaojingang/GEORank",
+            "stars": 565,
+            "license": "Apache-2.0",
+            "pushed_at": "2026-11-11",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "limelit-open",
+          "name": "Limelit Open",
+          "url": "https://github.com/limelit-co/open",
+          "description": {
+            "en": "Self-hosted AI visibility tracking for AEO, GEO, and LLMO across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews.",
+            "zh": "自托管的 AI 可见性追踪平台，覆盖 ChatGPT、Claude、Perplexity、Gemini 与 Google AI Overviews 的 AEO、GEO 与 LLMO。"
+          },
+          "meta": {
+            "engines": [
+              "ChatGPT",
+              "Claude",
+              "Perplexity",
+              "Gemini",
+              "AI Overviews"
+            ],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "limelit-co/open",
+            "stars": 431,
+            "license": "Apache-2.0",
+            "pushed_at": "2026-11-30",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "marmalade",
+          "name": "Marmalade",
+          "url": "https://github.com/AlexjComeau/marmalade",
+          "description": {
+            "en": "Open-source alternative to Profound, Peec AI, and Jam that finds which brands and pages generative engines cite.",
+            "zh": "Profound、Peec AI 与 Jam 的开源替代方案，找出生成式引擎引用了哪些品牌与页面。"
+          },
+          "meta": {
+            "engines": [],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "AlexjComeau/marmalade",
+            "stars": 199,
+            "license": "MIT",
+            "pushed_at": "2026-12-12",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        },
+        {
+          "id": "oneglanse",
+          "name": "Oneglanse",
+          "url": "https://github.com/oneglanse/oneglanse",
+          "description": {
+            "en": "Open-source AI visibility, AEO, and GEO tracker for ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews.",
+            "zh": "开源 AI 可见性、AEO 与 GEO 追踪器，覆盖 ChatGPT、Perplexity、Gemini、Claude 与 Google AI Overviews。"
+          },
+          "meta": {
+            "engines": [
+              "ChatGPT",
+              "Perplexity",
+              "Gemini",
+              "Claude",
+              "AI Overviews"
+            ],
+            "deploy": [
+              "self_hosted"
+            ]
+          },
+          "repo": {
+            "full_name": "oneglanse/oneglanse",
+            "stars": 281,
+            "license": "MIT",
+            "pushed_at": "2026-11-13",
+            "archived": false,
+            "fetched_at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "kind": "doc",
+      "items": [
+        {
+          "id": "anthropic-crawlers",
+          "name": "Anthropic Crawlers",
+          "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+          "description": {
+            "en": "Explains ClaudeBot, Claude-SearchBot, and Claude-User, how Anthropic bots treat robots.txt, and how site owners can block them.",
+            "zh": "解释 ClaudeBot、Claude-SearchBot 与 Claude-User 三种机器人、它们如何对待 robots.txt，以及站长如何屏蔽它们。"
+          },
+          "meta": {
+            "publisher": "Anthropic",
+            "doc_type": "crawler_reference",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "bing-webmaster-guidelines",
+          "name": "Bing Webmaster Guidelines",
+          "url": "https://www.bing.com/webmasters/help/webmasters-guidelines-30fba23a",
+          "description": {
+            "en": "Official guidelines from Microsoft for crawling, indexing, and ranking well in Bing Search.",
+            "zh": "微软官方指南，说明如何在 Bing 搜索中被更好地抓取、索引与排名。"
+          },
+          "meta": {
+            "publisher": "Microsoft",
+            "doc_type": "guide",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "cloudflare-ai-crawl-control",
+          "name": "Cloudflare AI Crawl Control",
+          "url": "https://developers.cloudflare.com/ai-crawl-control/",
+          "description": {
+            "en": "Documentation for observing, controlling, and managing how AI crawlers access sites at Cloudflare's edge.",
+            "zh": "在 Cloudflare 边缘节点观测、控制与管理 AI 爬虫访问的官方文档。"
+          },
+          "meta": {
+            "publisher": "Cloudflare",
+            "doc_type": "vendor_docs",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "google-crawler-overview",
+          "name": "Google Crawler Overview",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+          "description": {
+            "en": "Overview of Google's crawlers and fetchers, including user-agent tokens, verification methods, and technical properties.",
+            "zh": "Google 爬虫与抓取器总览，包括 user-agent 标识、验证方法与技术属性。"
+          },
+          "meta": {
+            "publisher": "Google",
+            "doc_type": "crawler_reference",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "google-search-ai-features-guide",
+          "name": "Google Search AI Features Guide",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "description": {
+            "en": "Official guidance for optimizing websites for AI Overviews and AI Mode, including a mythbusting section on AEO and GEO claims.",
+            "zh": "针对 AI Overviews 与 AI Mode 的官方优化指南，并包含对 AEO/GEO 常见说法的辟谣章节。"
+          },
+          "meta": {
+            "publisher": "Google",
+            "doc_type": "guide",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "google-extended-token",
+          "name": "Google-Extended Token",
+          "url": "https://developers.google.com/crawling/docs/google-extended",
+          "description": {
+            "en": "Explains the Google-Extended robots.txt product token that controls use of content for Gemini training and non-Search grounding.",
+            "zh": "解释 Google-Extended 这个 robots.txt 产品令牌，它控制内容是否用于 Gemini 训练及非 Search 的 grounding。"
+          },
+          "meta": {
+            "publisher": "Google",
+            "doc_type": "robots_token",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "indexnow",
+          "name": "IndexNow",
+          "url": "https://www.indexnow.org/documentation",
+          "description": {
+            "en": "Documentation for the open protocol that lets sites instantly submit changed URLs to participating search engines such as Bing and Yandex.",
+            "zh": "开放协议文档，站点可借此把变更的 URL 即时提交给 Bing、Yandex 等参与的搜索引擎。"
+          },
+          "meta": {
+            "publisher": "IndexNow",
+            "doc_type": "protocol_spec",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "llms-txt",
+          "name": "llms.txt",
+          "url": "https://llmstxt.org/",
+          "description": {
+            "en": "Specification for the llms.txt Markdown file that helps large language models find and use a website's key content.",
+            "zh": "llms.txt Markdown 文件规范，帮助大语言模型找到并使用网站的核心内容。"
+          },
+          "meta": {
+            "publisher": "llmstxt.org",
+            "doc_type": "community_spec",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "openai-crawlers-overview",
+          "name": "OpenAI Crawlers Overview",
+          "url": "https://developers.openai.com/api/docs/bots",
+          "description": {
+            "en": "Official overview of GPTBot, OAI-SearchBot, ChatGPT-User, and their robots.txt controls and published IP ranges.",
+            "zh": "GPTBot、OAI-SearchBot、ChatGPT-User 的官方总览，包括 robots.txt 控制项与公开 IP 段。"
+          },
+          "meta": {
+            "publisher": "OpenAI",
+            "doc_type": "crawler_reference",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "perplexity-crawlers",
+          "name": "Perplexity Crawlers",
+          "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+          "description": {
+            "en": "Official documentation for PerplexityBot and Perplexity-User, including robots.txt settings, IP ranges, and WAF configuration guidance.",
+            "zh": "PerplexityBot 与 Perplexity-User 的官方文档，包括 robots.txt 设置、IP 段与 WAF 配置指引。"
+          },
+          "meta": {
+            "publisher": "Perplexity",
+            "doc_type": "crawler_reference",
+            "checked": "2026-12"
+          }
+        },
+        {
+          "id": "rfc-9309-robots-exclusion-protocol",
+          "name": "RFC 9309: Robots Exclusion Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc9309.html",
+          "description": {
+            "en": "IETF standard that defines how the robots.txt exclusion protocol is parsed and respected by crawlers.",
+            "zh": "IETF 标准，定义爬虫如何解析并遵守 robots.txt 排除协议。"
+          },
+          "meta": {
+            "publisher": "IETF",
+            "doc_type": "standard",
+            "checked": "2026-12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "kind": "paper",
+      "items": [
+        {
+          "id": "adversarial-search-engine-optimization-for-large-language-models",
+          "name": "Adversarial Search Engine Optimization for Large Language Models",
+          "url": "https://arxiv.org/abs/2406.18382",
+          "description": {
+            "en": "Introduces preference manipulation attacks that use crafted website content to make LLMs promote attacker products and discredit competitors.",
+            "zh": "提出偏好操纵攻击：精心构造的网站内容可以诱使 LLM 推广攻击者的产品并贬低竞争对手。"
+          },
+          "meta": {
+            "arxiv_id": "2406.18382",
+            "venue": "arXiv preprint",
+            "peer_reviewed": false
+          },
+          "metrics": {
+            "citations": {
+              "count": 110,
+              "source": "OpenAlex",
+              "as_of": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": "geo-generative-engine-optimization",
+          "name": "GEO: Generative Engine Optimization",
+          "url": "https://arxiv.org/abs/2311.09735",
+          "description": {
+            "en": "KDD 2024 paper that formalizes generative engine optimization and evaluates nine content-optimization tactics for visibility in generative answers.",
+            "zh": "KDD 2024 论文，正式提出生成式引擎优化框架，并评估九种内容优化策略在生成式回答中的可见性效果。"
+          },
+          "meta": {
+            "arxiv_id": "2311.09735",
+            "venue": "KDD 2024",
+            "peer_reviewed": true
+          },
+          "metrics": {
+            "citations": {
+              "count": 403,
+              "source": "OpenAlex",
+              "as_of": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": "manipulating-large-language-models-to-increase-product-visibility",
+          "name": "Manipulating Large Language Models to Increase Product Visibility",
+          "url": "https://arxiv.org/abs/2404.07981",
+          "description": {
+            "en": "Shows that adding a strategic text sequence to a product page can significantly raise its chance of being the top LLM recommendation.",
+            "zh": "证明在商品页面加入策略性文本序列能显著提高其成为 LLM 首选推荐的概率。"
+          },
+          "meta": {
+            "arxiv_id": "2404.07981",
+            "venue": "arXiv preprint",
+            "peer_reviewed": false
+          },
+          "metrics": {
+            "citations": {
+              "count": 107,
+              "source": "OpenAlex",
+              "as_of": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": "ranking-manipulation-for-conversational-search-engines",
+          "name": "Ranking Manipulation for Conversational Search Engines",
+          "url": "https://arxiv.org/abs/2406.03589",
+          "description": {
+            "en": "EMNLP 2024 study of prompt injections that alter the ranking and citation order of sources in conversational search answers.",
+            "zh": "EMNLP 2024 研究，考察提示注入如何改变对话式搜索回答中来源的排名与引用顺序。"
+          },
+          "meta": {
+            "arxiv_id": "2406.03589",
+            "venue": "EMNLP 2024",
+            "peer_reviewed": true
+          },
+          "metrics": {
+            "citations": {
+              "count": 67,
+              "source": "OpenAlex",
+              "as_of": "2026-12-18"
+            }
+          }
+        }
+      ],
+      "parent": "research"
+    },
+    {
+      "id": "benchmarks",
+      "kind": "paper",
+      "items": [
+        {
+          "id": "c-seo-bench",
+          "name": "C-SEO Bench",
+          "url": "https://arxiv.org/abs/2506.11097",
+          "description": {
+            "en": "NeurIPS 2025 Datasets and Benchmarks paper that tests conversational SEO methods across tasks, domains, and competitive adoption settings.",
+            "zh": "NeurIPS 2025 Datasets and Benchmarks 论文，跨任务、跨领域并在竞争性采用设定下测试对话式 SEO 方法。"
+          },
+          "meta": {
+            "arxiv_id": "2506.11097",
+            "venue": "NeurIPS D&B 2025",
+            "peer_reviewed": true
+          },
+          "metrics": {
+            "citations": {
+              "count": 42,
+              "source": "OpenAlex",
+              "as_of": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": "counter-geo-bench",
+          "name": "Counter-GEO-Bench",
+          "url": "https://arxiv.org/abs/2609.02316",
+          "description": {
+            "en": "EMNLP 2026 benchmark that evaluates defenses against information-distorting GEO rewrites using 247 quality-gated queries.",
+            "zh": "EMNLP 2026 基准，使用 247 条经人工校验、质量门槛过滤的查询评估针对信息扭曲型 GEO 重写的防御手段。"
+          },
+          "meta": {
+            "arxiv_id": "2609.02316",
+            "venue": "EMNLP 2026",
+            "peer_reviewed": true
+          },
+          "metrics": {
+            "citations": {
+              "count": 2,
+              "source": "OpenAlex",
+              "as_of": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": "geo-bench",
+          "name": "GEO-Bench",
+          "url": "https://arxiv.org/abs/2605.29107",
+          "description": {
+            "en": "Unified benchmark that compares black-box, white-box, and white-hat GEO ranking-manipulation methods under one protocol.",
+            "zh": "统一基准，在同一协议下比较黑盒、白盒与白帽 GEO 排名操纵方法。"
+          },
+          "meta": {
+            "arxiv_id": "2605.29107",
+            "venue": "arXiv preprint",
+            "peer_reviewed": false
+          },
+          "metrics": {
+            "citations": {
+              "count": 11,
+              "source": "OpenAlex",
+              "as_of": "2026-12-18"
+            }
+          }
+        }
+      ],
+      "parent": "research"
+    },
+    {
+      "id": "industry",
+      "kind": "industry",
+      "items": [
+        {
+          "id": "ahrefs-ai-traffic-research",
+          "name": "Ahrefs AI Traffic Research",
+          "url": "https://ahrefs.com/blog/ai-traffic-research/",
+          "description": {
+            "en": "Analysis of roughly 35,000 websites showing that AI referrals are a small share of traffic and how AI traffic differs by site size and industry.",
+            "zh": "基于约 35,000 个网站的分析，发现 AI 引荐流量占比很小，并揭示 AI 流量随站点规模与行业变化的差异。"
+          },
+          "meta": {
+            "published": "2025-03",
+            "affiliation": "vendor",
+            "methodology": "public",
+            "sample": "~35,000 websites"
+          }
+        },
+        {
+          "id": "airops-state-of-ai-search-2026",
+          "name": "AirOps State of AI Search 2026",
+          "url": "https://www.airops.com/research/the-2026-state-of-ai-search",
+          "description": {
+            "en": "Report drawn from millions of datapoints across ChatGPT, Gemini, Perplexity, and Google AI Mode on the freshness, structure, and off-site signals that drive citations.",
+            "zh": "基于 ChatGPT、Gemini、Perplexity 与 Google AI Mode 数百万数据点的报告，分析时效性、结构化与站外信号如何驱动引用。"
+          },
+          "meta": {
+            "published": "2025-12",
+            "affiliation": "vendor",
+            "methodology": "partial",
+            "sample": "millions of datapoints"
+          }
+        },
+        {
+          "id": "conductor-2026-aeo-geo-benchmarks-report",
+          "name": "Conductor 2026 AEO/GEO Benchmarks Report",
+          "url": "https://www.conductor.com/academy/aeo-geo-benchmarks-report/",
+          "description": {
+            "en": "Analysis of 13,770 enterprise domains, 3.3 billion sessions, and 17 million AI responses, with a published methodology and industry breakdowns.",
+            "zh": "覆盖 13,770 个企业域名、33 亿次会话与 1,700 万条 AI 回答的分析，公开了方法论与行业拆分。"
+          },
+          "meta": {
+            "published": "2025-11",
+            "affiliation": "vendor",
+            "methodology": "public",
+            "sample": "13,770 domains, 3.3B sessions, 17M AI responses"
+          }
+        },
+        {
+          "id": "minuttia-state-of-aeo-report-2026",
+          "name": "Minuttia State of AEO Report 2026",
+          "url": "https://minuttia.com/state-of-aeo",
+          "description": {
+            "en": "Survey of 599 SEO, content, and growth professionals on AEO adoption, budgets, measurement practices, and challenges.",
+            "zh": "对 599 名 SEO、内容与增长从业者的调查，涵盖 AEO 采用情况、预算、衡量实践与挑战。"
+          },
+          "meta": {
+            "published": "2026-06",
+            "affiliation": "independent",
+            "methodology": "public",
+            "sample": "599 respondents"
+          }
+        },
+        {
+          "id": "state-of-ai-search-optimization-2026",
+          "name": "State of AI Search Optimization 2026",
+          "url": "https://www.searchenginejournal.com/state-of-ai-search-optimization-2026/564367/",
+          "description": {
+            "en": "Kevin Indig's guide to the retrieval, citation, and trust factors that determine whether LLMs surface and cite a brand.",
+            "zh": "Kevin Indig 的指南，拆解决定 LLM 是否呈现并引用一个品牌的检索、引用与信任因素。"
+          },
+          "meta": {
+            "published": "2026-01",
+            "affiliation": "independent",
+            "methodology": "partial",
+            "sample": null
+          }
+        }
+      ],
+      "parent": "research"
+    },
+    {
+      "id": "commercial",
+      "kind": "commercial",
+      "items": [
+        {
+          "id": "ahrefs-brand-radar",
+          "name": "Ahrefs Brand Radar",
+          "url": "https://ahrefs.com/brand-radar",
+          "description": {
+            "en": "Tracks brand mentions, citations, and share of voice across AI Overviews, AI Mode, ChatGPT, Gemini, Perplexity, and Claude.",
+            "zh": "追踪品牌在 AI Overviews、AI Mode、ChatGPT、Gemini、Perplexity 与 Claude 中的提及、引用与声量份额。"
+          },
+          "meta": {
+            "category": "tracking",
+            "starting_price": "$50/mo",
+            "engines": {
+              "count": "6",
+              "unit": "engines"
+            }
+          }
+        },
+        {
+          "id": "athenahq",
+          "name": "AthenaHQ",
+          "url": "https://athenahq.ai/",
+          "description": {
+            "en": "AEO and GEO platform for commercial and enterprise businesses, combining AI search visibility tracking with agents.",
+            "zh": "面向商业与企业客户的 AEO 与 GEO 平台，将 AI 搜索可见性追踪与智能体结合。"
+          },
+          "meta": {
+            "category": "aeo_geo",
+            "starting_price": "$295/mo",
+            "engines": {
+              "count": "11+",
+              "unit": "models"
+            }
+          }
+        },
+        {
+          "id": "authoritas",
+          "name": "Authoritas",
+          "url": "https://www.authoritas.com/",
+          "description": {
+            "en": "SEO platform that adds AI search visibility tracking alongside classic rank tracking.",
+            "zh": "在经典排名追踪之外增加 AI 搜索可见性追踪的 SEO 平台。"
+          },
+          "meta": {
+            "category": "seo_ai_visibility",
+            "starting_price": null,
+            "engines": null
+          }
+        },
+        {
+          "id": "botify",
+          "name": "Botify",
+          "url": "https://www.botify.com/",
+          "description": {
+            "en": "AI search optimization platform focused on large-site crawling, indexing, and technical performance.",
+            "zh": "聚焦大型站点抓取、索引与技术性能的 AI 搜索优化平台。"
+          },
+          "meta": {
+            "category": "ai_search_optimization",
+            "starting_price": null,
+            "engines": null
+          }
+        },
+        {
+          "id": "conductor",
+          "name": "Conductor",
+          "url": "https://www.conductor.com/",
+          "description": {
+            "en": "Enterprise AEO and SEO platform with AI search visibility, content generation, website monitoring, and turnkey agents.",
+            "zh": "企业级 AEO 与 SEO 平台，提供 AI 搜索可见性、内容生成、7×24 站点监控与开箱即用的智能体。"
+          },
+          "meta": {
+            "category": "aeo_geo",
+            "starting_price": null,
+            "engines": null
+          }
+        },
+        {
+          "id": "evertune",
+          "name": "Evertune",
+          "url": "https://www.evertune.ai/",
+          "description": {
+            "en": "AI brand monitoring platform that tracks how models represent a brand across the customer journey.",
+            "zh": "AI 品牌监测平台，追踪模型在客户旅程各阶段如何描述品牌。"
+          },
+          "meta": {
+            "category": "brand_monitoring",
+            "starting_price": null,
+            "engines": {
+              "count": "11",
+              "unit": "models"
+            }
+          }
+        },
+        {
+          "id": "geoptie",
+          "name": "Geoptie",
+          "url": "https://geoptie.com/",
+          "description": {
+            "en": "AI visibility platform that shows how ChatGPT, Gemini, Claude, Perplexity, and Google AI answer buyer questions, which sources they cite, and what to fix.",
+            "zh": "AI 可见性平台，展示 ChatGPT、Gemini、Claude、Perplexity 与 Google AI 如何回答买家问题、引用哪些来源以及该修什么。"
+          },
+          "meta": {
+            "category": "ai_visibility",
+            "starting_price": "$49/mo",
+            "engines": null
+          }
+        },
+        {
+          "id": "knowatoa",
+          "name": "Knowatoa",
+          "url": "https://knowatoa.com/",
+          "description": {
+            "en": "AI visibility tool for agencies that tracks what ChatGPT, AI Overviews, Claude, and Gemini say about every client under one plan.",
+            "zh": "面向代理商的 AI 可见性工具，用一个套餐追踪 ChatGPT、AI Overviews、Claude 与 Gemini 对每个客户的表述。"
+          },
+          "meta": {
+            "category": "ai_visibility",
+            "starting_price": "$99/mo",
+            "engines": null
+          }
+        },
+        {
+          "id": "peec-ai",
+          "name": "Peec AI",
+          "url": "https://peec.ai/",
+          "description": {
+            "en": "AI search platform for marketing teams that tracks how brands are discovered, represented, and recommended in AI answers.",
+            "zh": "面向营销团队的 AI 搜索平台，追踪品牌在 AI 回答中如何被发现、呈现与推荐。"
+          },
+          "meta": {
+            "category": "tracking",
+            "starting_price": "$95/mo",
+            "engines": {
+              "count": "20+",
+              "unit": "models"
+            }
+          }
+        },
+        {
+          "id": "profound",
+          "name": "Profound",
+          "url": "https://www.tryprofound.com/",
+          "description": {
+            "en": "AI marketing platform that shows what customers ask AI, deploys agents to act on it, and measures the results.",
+            "zh": "AI 营销平台，展示客户向 AI 提问什么、派智能体据此行动并衡量结果。"
+          },
+          "meta": {
+            "category": "ai_marketing",
+            "starting_price": null,
+            "engines": null
+          }
+        },
+        {
+          "id": "rankscale",
+          "name": "Rankscale",
+          "url": "https://rankscale.ai/",
+          "description": {
+            "en": "AI visibility platform for agencies and enterprise teams that monitors and improves brand appearances across more than 17 AI engines.",
+            "zh": "面向代理商与企业团队的 AI 可见性平台，在 17 个以上 AI 引擎中监测并提升品牌呈现。"
+          },
+          "meta": {
+            "category": "ai_visibility",
+            "starting_price": "$99/mo",
+            "engines": {
+              "count": "17+",
+              "unit": "engines"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

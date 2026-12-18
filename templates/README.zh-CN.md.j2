@@ -1,0 +1,101 @@
+# Awesome GEO Stack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> 精选 GEO（生成式引擎优化）全栈资源：Agent Skills、开源工具、代码与官方文档，助你在 AI 搜索中获得可见性与引用。
+
+[English](README.md) | 简体中文
+
+Generative Engine Optimization（GEO，生成式引擎优化）是一套让内容在 ChatGPT、Google AI Overviews、Google AI Mode、Perplexity、Gemini、Claude、Copilot 等生成式搜索引擎的回答中可被发现、可被检索、可被引用的方法。本列表围绕三个原则组织：
+
+- Skills 打头阵：可安装的 Agent Skills 排在首位，因为它们把 GEO 方法变成编码智能体里可重复执行的工作流。
+- 开源优先：主要章节只收录开源的工具、代码与系统；商业平台集中放在明确标注的附录。
+- 官方文档优先：文档章节只链接搜索引擎与 AI 平台的第一方来源。
+
+元信息：每个条目末尾带一段紧凑的快照，例如 ★ 36k · MIT · 更新于 2026-12 · Claude Code / Codex。Stars、License 与最近提交时间来自 GitHub API，引用量来自 {{ citations_source }}，其余人工字段的定义见 contributing.md。所有快照按月刷新，当前快照月份为 {{ snapshot_month }}。
+
+按你的目标选择阅读路径：
+
+- 想给 Claude Code、Codex、Cursor 等编码智能体装一个 GEO 技能？从 Agent Skills 开始。
+- 想找可二次开发的库、linter、命令行工具或 MCP 服务器？从开源工具与代码开始。
+- 想自部署 AI 可见性监测或端到端 GEO 系统？从 GEO 系统开始。
+- 想搞清楚爬虫、robots.txt 与 AI 答案如何选源的原始依据？从官方文档开始。
+- 想看同行评审论文或大规模行业研究？从研究与论文开始。
+
+## 目录
+
+- [Agent Skills](#agent-skills)
+- [开源工具与代码](#开源工具与代码)
+- [GEO 系统](#geo-系统)
+- [官方文档](#官方文档)
+- [研究与论文](#研究与论文)
+  - [基础论文](#基础论文)
+  - [基准与数据集](#基准与数据集)
+  - [行业研究与文章](#行业研究与文章)
+- [商业工具附录](#商业工具附录)
+
+## Agent Skills
+
+可安装进 Claude Code、Codex、Cursor、Gemini CLI 等编码智能体的技能。每个条目都链接到公开仓库，安装方式与兼容的智能体见仓库说明。末尾元信息依次为 Stars、License、最近提交月份与兼容的智能体。
+
+{% for item in sections.skills.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+## 开源工具与代码
+
+可以本地运行或嵌入自有 GEO 管线的库、linter、命令行工具、智能体与 MCP 服务器。末尾元信息依次为 Stars、License、最近提交月份与工具形态。
+
+{% for item in sections.tools.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+## GEO 系统
+
+可自部署、端到端的平台，用于监测并提升品牌在 AI 回答中的出现、提及与引用。条目按字母顺序排列。末尾元信息依次为 Stars、License、最近提交月份，有公开说明时列出覆盖的 AI 引擎，最后是部署方式。
+
+{% for item in sections.systems.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+## 官方文档
+
+来自搜索引擎与 AI 平台的第一方文档，涵盖抓取、索引、robots.txt 控制以及在生成式回答中的呈现。本章节只收录官方厂商域名。末尾元信息列出发布方、文档类型与本列表最后一次核验页面的月份。
+
+{% for item in sections.docs.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+## 研究与论文
+
+关于生成式引擎优化、引用行为与排名操纵的同行评审论文、预印本、基准测试与行业研究。
+
+### 基础论文
+
+{% for item in sections.papers.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+### 基准与数据集
+
+{% for item in sections.benchmarks.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+### 行业研究与文章
+
+{% for item in sections.industry.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+## 商业工具附录
+
+**Commercial · Not audited（商业产品 · 未经审核）。** 以下平台均为商业产品，仅供索引参考。条目按字母顺序排列，本列表不对其进行评估或背书，也不接受付费排位。末尾元信息列出产品类别、公开起始价（或需联系销售），以及有公开说明时的引擎覆盖数量。
+
+{% for item in sections.commercial.entries %}
+- [{{ item.name }}]({{ item.url }}) - {{ item.description.zh }} _{{ meta(item, 'zh') }}_
+{% endfor %}
+
+## 贡献
+
+欢迎贡献。收录标准、条目格式、元信息字段与评审流程见 [contributing.md](contributing.md)，随后可提交 pull request 或 issue。请编辑 `data/resources.json`，并用 `uv run python scripts/geo_stack.py render` 重新生成 README；提交前在本地运行 `pnpm install && pnpm lint`。
+
+在法律允许的最大范围内，作者已依据 [CC0 1.0](LICENSE) 放弃对本列表内容的全部著作权及相关权利。示例代码采用 [MIT 许可](LICENSE-CODE)。
