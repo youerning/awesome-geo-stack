@@ -1,6 +1,4 @@
-# Awesome GEO Stack
-
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome GEO Stack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > 精选 GEO（生成式引擎优化）全栈资源：Agent Skills、开源工具、代码与官方文档，助你在 AI 搜索中获得可见性与引用。
 

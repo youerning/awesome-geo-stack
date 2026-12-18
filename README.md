@@ -1,6 +1,4 @@
-# Awesome GEO Stack
-
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome GEO Stack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated stack of agent skills, open-source tools, code, and official docs for Generative Engine Optimization (GEO) and AI search visibility.
 
