@@ -1,0 +1,14 @@
+{
+  "name": "awesome-geo-stack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curated GEO stack: agent skills, open-source tools, code, and official docs for Generative Engine Optimization and AI search visibility.",
+  "license": "CC0-1.0",
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "lint": "awesome-lint"
+  },
+  "devDependencies": {
+    "awesome-lint": "^2.3.0"
+  }
+}
